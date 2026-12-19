@@ -10,15 +10,16 @@ Hands-on cybersecurity laboratory exercises, reconnaissance workflows, exploitat
 | Folder | Focus Area | Primary Tools / Concepts |
 | :--- | :--- | :--- |
 | `scope-and-roe/` | Scope & Rules of Engagement | Authorization boundaries, testing windows, reporting rules |
-| `lab-01-intro/` | Lab Environment & Basics | Baseline setup, tooling verification |
-| `lab-03-sql-injection/` | Web Application Security | SQLi identification, parameterization, remediation |
-| `lab-04-reconnaissance/` | Information Gathering | Passive & active enumeration, OSINT hygiene |
-| `lab-05-nmap-scanning/` | Network Scanning | Port/service discovery, NSE scripts, firewall awareness |
-| `lab-06-enumeration/` | Service Enumeration | SMB/HTTP/auth enumeration, attack surface mapping |
-| `lab-07-metasploit-exploitation/` | Exploitation & Validation | Controlled exploit testing, post-exploitation notes |
+| `lab-00-intro/` | Lab Environment & Basics | Baseline setup, tooling verification |
+| `lab-01-sql-injection/` | Web Application Security | SQLi identification, parameterization, remediation |
+| `lab-03-reconnaissance/` | Information Gathering | Passive & active enumeration, OSINT hygiene |
+| `lab-02-tcp-packet-analysis-wireshark.pdf` | Traffic Analysis | TCP handshakes, retransmissions, anomaly triage |
+| `lab-04-nmap-scanning/` | Network Scanning | Port/service discovery, NSE scripts, firewall awareness |
+| `lab-05-enumeration/` | Service Enumeration | SMB/HTTP/auth enumeration, attack surface mapping |
+| `lab-06-metasploit-exploitation/` | Exploitation & Validation | Controlled exploit testing, post-exploitation notes |
 | `buffer-overflow-attack/` | Memory Corruption | Stack layout, offset analysis, safe coding fixes |
 | `packet-sniffing-and-spoofing/` | Network Manipulation | ARP/packet inspection, Layer 2/3 defenses |
-| `lab-03-tcp-packet-analysis-wireshark.pdf` | Traffic Analysis | TCP handshakes, retransmissions, anomaly triage |
+
 
 ## Recommended Folder Naming (Before Push)
 
